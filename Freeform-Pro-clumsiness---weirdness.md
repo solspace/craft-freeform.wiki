@@ -1,6 +1,6 @@
 Perhaps one of the most common types of questions we receive are about confusion with Freeform Lite vs Freeform Pro and some of the clumsiness about the way things are. This document will hopefully explain why things are the way they are.
 
-To be clear, we don't have much of a choice in the way things are currently handled, so there will be some awkward and clumsy parts with Freeform until Craft makes the _Edition toggling_ feature available, which might not be until a couple months after the April 4th launch we've been told.
+To be clear, we don't have much of a choice in the way things are currently handled, so there will be some **temporary** awkward and clumsy parts with Freeform until Craft makes the _Edition toggling_ feature available, which might not be until a couple months after the April 4th launch we've been told.
 
 ## Why 2 different plugins?
 
